@@ -12,7 +12,7 @@ const screenStyles = StyleSheet.create({
   contentText: {
     alignSelf: 'flex-start',
     color: colors.black,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 24,
     letterSpacing: -0.2,
     lineHeight: 28,
@@ -38,9 +38,7 @@ const screenStyles = StyleSheet.create({
     alignSelf: 'stretch',
     flex: 1,
   },
-  text: {
-    fontFamily: 'AvertaStd-Regular',
-  },
+  text: {},
 });
 
 export default screenStyles;

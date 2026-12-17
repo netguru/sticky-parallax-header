@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     color: colors.white,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 30,
     textAlign: 'center',
     textTransform: 'uppercase',

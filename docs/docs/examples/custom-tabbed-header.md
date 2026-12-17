@@ -186,7 +186,7 @@ const styles = StyleSheet.create({
   titleStyle: {
     backgroundColor: colors.semitransparentBlack,
     color: colors.white,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 40,
     padding: 10,
   },
@@ -199,7 +199,7 @@ const styles = StyleSheet.create({
   },
   tabText: {
     color: colors.white,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 16,
     lineHeight: 20,
     paddingHorizontal: 12,
@@ -207,7 +207,7 @@ const styles = StyleSheet.create({
   },
   tabTextActiveStyle: {
     color: colors.black,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 16,
     lineHeight: 20,
     paddingHorizontal: 12,

@@ -19,7 +19,7 @@ const styles = StyleSheet.create({
   },
   sectionFooterLabel: {
     color: colors.primaryGreen,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 20,
     textAlign: 'left',
     textTransform: 'uppercase',

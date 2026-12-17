@@ -134,7 +134,7 @@ export const ExampleLink: React.FC<ExampleLinkProps> = ({ routeName, label, test
 const styles = StyleSheet.create({
   linkLabel: {
     color: colors.purplishBlue,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 20,
     padding: 10,
   },

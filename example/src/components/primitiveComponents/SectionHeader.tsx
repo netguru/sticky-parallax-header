@@ -25,7 +25,7 @@ const styles = StyleSheet.create({
   },
   sectionHeaderLabel: {
     color: colors.primaryGreen,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 24,
     textAlign: 'left',
     textTransform: 'uppercase',
