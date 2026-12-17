@@ -38,8 +38,7 @@ const screenStyles = StyleSheet.create({
     alignSelf: 'stretch',
     flex: 1,
   },
-  text: {
-  },
+  text: {},
 });
 
 export default screenStyles;
