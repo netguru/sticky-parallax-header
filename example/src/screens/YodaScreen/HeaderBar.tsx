@@ -64,7 +64,7 @@ const styles = StyleSheet.create({
   },
   headerText: {
     color: colors.white,
-    fontFamily: 'AvertaStd-Semibold',
+    fontWeight: '600',
     fontSize: 20,
     paddingLeft: 20,
   },

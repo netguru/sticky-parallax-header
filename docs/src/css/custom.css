@@ -5,14 +5,6 @@
  */
 
 
-@font-face {
-  font-family: 'avertastd-regular';
-  src: url('../../static/fonts/avertastd-regular-webfont.woff2') format('woff2'),
-  url('../../static/fonts/avertastd-regular-webfont.woff') format('woff');
-  font-weight: normal;
-  font-style: normal;
-}
-
 /* You can override the default Infima variables here. */
 :root {
   --ifm-color-primary: #00D563;
@@ -28,7 +20,6 @@
   --ifm-color-background: white;
   --ifm-color-background-lighter: #FAFAFA;
   --ifm-code-font-size: 95%;
-  --ifm-font-family-base:  "avertastd-regular", sans-serif;
   --ifm-font-n-netguru:  url('../../static/img/N-Netguru.png');
   --ifm-footer-background-color: #232323;
   --ifm-background-color-footer: #232323;
